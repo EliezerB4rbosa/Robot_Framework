@@ -22,7 +22,7 @@ python -m pip install -r requirements.txt
 ## Running the tests
 
 ```bash
-robot --outputdir results tests/api_jsonplaceholder.robot
+robot --outputdir results tests/teste_api.robot
 ```
 
 After the run, open these files in the `results` folder:
@@ -47,7 +47,7 @@ After the run, open these files in the `results` folder:
 ```
 Robot_Framework/
 ├── tests/
-│   └── api_jsonplaceholder.robot
+│   └── teste_api.robot
 ├── requirements.txt
 ├── .gitignore
 └── README.md
