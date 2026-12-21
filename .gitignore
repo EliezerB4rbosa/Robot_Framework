@@ -1,0 +1,14 @@
+﻿# Relatórios gerados pelo Robot Framework
+results/
+output.xml
+log.html
+report.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Segredos: nunca versionar
+.env
