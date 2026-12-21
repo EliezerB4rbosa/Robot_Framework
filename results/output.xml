@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.13.5 on win32)" generated="2026-12-21T14:18:51.099261" rpa="false" schemaversion="5">
+<suite id="s1" name="Teste Api" source="C:\Users\Eloi\Desktop\Eliezer\Testes Robot\tests\teste_api.robot">
+<test id="s1-t1" name="Consultar lista de posts" line="17">
+<kw name="Abrir sessao da API">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:52.649359" level="INFO">Creating Session using : alias=api, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>api</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=${True}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-12-21T14:18:52.649075" elapsed="0.000538"/>
+</kw>
+<doc>Cria uma sessão nomeada "api" apontando para https://jsonplaceholder.typicode.com.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.647262" elapsed="0.002481"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:52.736202" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts 
+ path_url=/posts 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-12-21T14:18:52.736391" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 21 Dec 2026 17:18:52 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'Content-Encoding': 'gzip', 'etag': 'W/"6b80-Ybsq/K6GwwqrYkAsFxqDXGC7DoM"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599999', 'x-ratelimit-reset': '1790812826', 'Age': '8987', 'cf-cache-status': 'HIT', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qdAzevBTE2rywsNtlbmwJxkYE88jGUzxSKAVjiKuXn0ugAUaNzhhSSfmQK6GbjPU9kUXvps4jmzmHXoU4FB28KQqsgSBqnD61K9pxkuX6oh9jDjgmj5AIsPBHy7d4bkd9beoE6eFEC4R9rO41AIzJEQRlx3oXDybQ4Kl"}]}', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Server': 'cloudflare', 'CF-RAY': 'a6d88c6ba8431ada-GRU', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body=[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+    "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "qui est esse",
+    "body": "est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla"
+  },
+  {
+    "userId": 1,
+    "id": 3,
+    "title": "ea molestias quasi exercitationem repellat qui ipsa sit aut",
+    "body": "et iusto sed quo iure\nvoluptatem occaecati omnis eligendi aut ad\nvoluptatem doloribus vel accusantium quis pariatur\nmolestiae porro eius odio et labore et velit aut"
+  },
+  {
+    "userId": 1,
+    "id": 4,
+    "title": "eum et est occaecati",
+    "body": "ullam et saepe reiciendis voluptatem adipisci\nsit amet autem assumenda provident rerum culpa\nquis hic commodi nesciunt rem tenetur doloremque ipsam iure\nquis sunt voluptatem rerum illo velit"
+  },
+  {
+    "userId": 1,
+    "id": 5,
+    "title": "nesciunt quas odio",
+    "body": "repudiandae veniam quaerat sunt sed\nalias aut fugiat sit autem sed est\nvoluptatem omnis possimus esse voluptatibus quis\nest aut tenetur dolor neque"
+  },
+  {
+    "userId": 1,
+    "id": 6,
+    "title": "dolorem eum magni eos aperiam quia",
+    "body": "ut aspernatur corporis harum nihil quis provident sequi\nmollitia nobis aliquid molestiae\nperspiciatis et ea nemo ab reprehenderit accusantium quas\nvoluptate dolores velit et doloremque molestiae"
+  },
+  {
+    "userId": 1,
+    "id": 7,
+    "title": "magnam facilis autem",
+    "body": "dolore placeat quibusdam ea quo vitae\nmagni quis enim qui quis quo nemo aut saepe\nquidem repellat excepturi ut quia\nsunt ut sequi eos ea sed quas"
+  },
+  {
+    "userId": 1,
+    "id": 8,
+    "title": "dolorem dolore est ipsam",
+    "body": "dignissimos aperiam dolorem qui eum\nfacilis quibusdam animi sint suscipit qui sint possimus cum\nquaerat magni maiores excepturi\nipsam ut commodi dolor voluptatum modi aut vitae"
+  },
+  {
+    "userId": 1,
+    "id": 9,
+    "title": "nesciunt iure omnis dolorem tempora et accusantium",
+    "body": "consectetur animi nesciunt iure dolore\nenim quia ad\nveniam autem ut quam aut nobis\net est aut quod aut provident voluptas autem voluptas"
+  },
+  {
+    "userId": 1,
+    "id": 10,
+    "title": "optio molestias id quia eum",
+    "body": "quo et expedita modi cum officia vel magni\ndoloribus qui repudiandae\nvero nisi sit\nquos veniam quod sed accusamus veritatis error"
+  },
+  {
+    "userId": 2,
+    "id": 11,
+    "title": "et ea vero quia laudantium autem",
+    "body": "delectus reiciendis molestiae occaecati non minima eveniet qui voluptatibus\naccusamus in eum beatae sit\nvel qui neque voluptates ut commodi qui incidunt\nut animi commodi"
+  },
+  {
+    "userId": 2,
+    "id": 12,
+    "title": "in quibusdam tempore odit est dolorem",
+    "body": "itaque id aut magnam\npraesentium quia et ea odit et ea voluptas et\nsapiente quia nihil amet occaecati quia id voluptatem\nincidunt ea est distinctio odio"
+  },
+  {
+    "userId": 2,
+    "id": 13,
+    "title": "dolorum ut in voluptas mollitia et saepe quo animi",
+    "body": "aut dicta possimus sint mollitia voluptas commodi quo doloremque\niste corrupti reiciendis voluptatem eius rerum\nsit cumque quod eligendi laborum minima\nperferendis recusandae assumenda consectetur porro architecto ipsum ipsam"
+  },
+  {
+    "userId": 2,
+    "id": 14,
+    "title": "voluptatem eligendi optio",
+    "body": "fuga et accusamus dolorum perferendis illo voluptas\nnon doloremque neque facere\nad qui dolorum molestiae beatae\nsed aut voluptas totam sit illum"
+  },
+  {
+    "userId": 2,
+    "id": 15,
+    "title": "eveniet quod temporibus",
+    "body": "reprehenderit quos placeat\nvelit minima officia dolores impedit repudiandae molestiae nam\nvoluptas recusandae quis delectus\nofficiis harum fugiat vitae"
+  },
+  {
+    "userId": 2,
+    "id": 16,
+    "title": "sint suscipit perspiciatis velit dolorum rerum ipsa laboriosam odio",
+    "body": "suscipit nam nisi quo aperiam aut\nasperiores eos fugit maiores voluptatibus quia\nvoluptatem quis ullam qui in alias quia est\nconsequatur magni mollitia accusamus ea nisi voluptate dicta"
+  },
+  {
+    "userId": 2,
+    "id": 17,
+    "title": "fugit voluptas sed molestias voluptatem provident",
+    "body": "eos voluptas et aut odit natus earum\naspernatur fuga molestiae ullam\ndeserunt ratione qui eos\nqui nihil ratione nemo velit ut aut id quo"
+  },
+  {
+    "userId": 2,
+    "id": 18,
+    "title": "voluptate et itaque vero tempora molestiae",
+    "body": "eveniet quo quis\nlaborum totam consequatur non dolor\nut et est repudiandae\nest voluptatem vel debitis et magnam"
+  },
+  {
+    "userId": 2,
+    "id": 19,
+    "title": "adipisci placeat illum aut reiciendis qui",
+    "body": "illum quis cupiditate provident sit magnam\nea sed aut omnis\nveniam maiores ullam consequatur atque\nadipisci quo iste expedita sit quos voluptas"
+  },
+  {
+    "userId": 2,
+    "id": 20,
+    "title": "doloribus ad provident suscipit at",
+    "body": "qui consequuntur ducimus possimus quisquam amet similique\nsuscipit porro ipsam amet\neos veritatis officiis exercitationem vel fugit aut necessitatibus totam\nomnis rerum consequatur expedita quidem cumque explicabo"
+  },
+  {
+    "userId": 3,
+    "id": 21,
+    "title": "asperiores ea ipsam voluptatibus modi minima quia sint",
+    "body": "repellat aliquid praesentium dolorem quo\nsed totam minus non itaque\nnihil labore molestiae sunt dolor eveniet hic recusandae veniam\ntempora et tenetur expedita sunt"
+  },
+  {
+    "userId": 3,
+    "id": 22,
+    "title": "dolor sint quo a velit explicabo quia nam",
+    "body": "eos qui et ipsum ipsam suscipit aut\nsed omnis non odio\nexpedita earum mollitia molestiae aut atque rem suscipit\nnam impedit esse"
+  },
+  {
+    "userId": 3,
+    "id": 23,
+    "title": "maxime id vitae nihil numquam",
+    "body": "veritatis unde neque eligendi\nquae quod architecto quo neque vitae\nest illo sit tempora doloremque fugit quod\net et vel beatae sequi ullam sed tenetur perspiciatis"
+  },
+  {
+    "userId": 3,
+    "id": 24,
+    "title": "autem hic labore sunt dolores incidunt",
+    "body": "enim et ex nulla\nomnis voluptas quia qui\nvoluptatem consequatur numquam aliquam sunt\ntotam recusandae id dignissimos aut sed asperiores deserunt"
+  },
+  {
+    "userId": 3,
+    "id": 25,
+    "title": "rem alias distinctio quo quis",
+    "body": "ullam consequatur ut\nomnis quis sit vel consequuntur\nipsa eligendi ipsum molestiae et omnis error nostrum\nmolestiae illo tempore quia et distinctio"
+  },
+  {
+    "userId": 3,
+    "id": 26,
+    "title": "est et quae odit qui non",
+    "body": "similique esse doloribus nihil accusamus\nomnis dolorem fuga consequuntur reprehenderit fugit recusandae temporibus\nperspiciatis cum ut laudantium\nomnis aut molestiae vel vero"
+  },
+  {
+    "userId": 3,
+    "id": 27,
+    "title": "quasi id et eos tenetur aut quo autem",
+    "body": "eum sed dolores ipsam sint possimus debitis occaecati\ndebitis qui qui et\nut placeat enim earum aut odit facilis\nconsequatur suscipit necessitatibus rerum sed inventore temporibus consequatur"
+  },
+  {
+    "userId": 3,
+    "id": 28,
+    "title": "delectus ullam et corporis nulla voluptas sequi",
+    "body": "non et quaerat ex quae ad maiores\nmaiores recusandae totam aut blanditiis mollitia quas illo\nut voluptatibus voluptatem\nsimilique nostrum eum"
+  },
+  {
+    "userId": 3,
+    "id": 29,
+    "title": "iusto eius quod necessitatibus culpa ea",
+    "body": "odit magnam ut saepe sed non qui\ntempora atque nihil\naccusamus illum doloribus illo dolor\neligendi repudiandae odit magni similique sed cum maiores"
+  },
+  {
+    "userId": 3,
+    "id": 30,
+    "title": "a quo magni similique perferendis",
+    "body": "alias dolor cumque\nimpedit blanditiis non eveniet odio maxime\nblanditiis amet eius quis tempora quia autem rem\na provident perspiciatis quia"
+  },
+  {
+    "userId": 4,
+    "id": 31,
+    "title": "ullam ut quidem id aut vel consequuntur",
+    "body": "debitis eius sed quibusdam non quis consectetur vitae\nimpedit ut qui consequatur sed aut in\nquidem sit nostrum et maiores adipisci atque\nquaerat voluptatem adipisci repudiandae"
+  },
+  {
+    "userId": 4,
+    "id": 32,
+    "title": "doloremque illum aliquid sunt",
+    "body": "deserunt eos nobis asperiores et hic\nest debitis repellat molestiae optio\nnihil ratione ut eos beatae quibusdam distinctio maiores\nearum voluptates et aut adipisci ea maiores voluptas maxime"
+  },
+  {
+    "userId": 4,
+    "id": 33,
+    "title": "qui explicabo molestiae dolorem",
+    "body": "rerum ut et numquam laborum odit est sit\nid qui sint in\nquasi tenetur tempore aperiam et quaerat qui in\nrerum officiis sequi cumque quod"
+  },
+  {
+    "userId": 4,
+    "id": 34,
+    "title": "magnam ut rerum iure",
+    "body": "ea velit perferendis earum ut voluptatem voluptate itaque iusto\ntotam pariatur in\nnemo voluptatem voluptatem autem magni tempora minima in\nest distinctio qui assumenda accusamus dignissimos officia nesciunt nobis"
+  },
+  {
+    "userId": 4,
+    "id": 35,
+    "title": "id nihil consequatur molestias animi provident",
+    "body": "nisi error delectus possimus ut eligendi vitae\nplaceat eos harum cupiditate facilis reprehenderit voluptatem beatae\nmodi ducimus quo illum voluptas eligendi\net nobis quia fugit"
+  },
+  {
+    "userId": 4,
+    "id": 36,
+    "title": "fuga nam accusamus voluptas reiciendis itaque",
+    "body": "ad mollitia et omnis minus architecto odit\nvoluptas doloremque maxime aut non ipsa qui alias veniam\nblanditiis culpa aut quia nihil cumque facere et occaecati\nqui aspernatur quia eaque ut aperiam inventore"
+  },
+  {
+    "userId": 4,
+    "id": 37,
+    "title": "provident vel ut sit ratione est... (set the log level to DEBUG or TRACE to see the full content) 
+ </msg>
+<msg time="2026-12-21T14:18:52.736965" level="INFO">${resposta} = &lt;Response [200]&gt;</msg>
+<var>${resposta}</var>
+<arg>api</arg>
+<arg>/posts</arg>
+<arg>expected_status=200</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.649897" elapsed="0.087107"/>
+</kw>
+<kw name="Get Length" owner="BuiltIn">
+<msg time="2026-12-21T14:18:52.738073" level="INFO">Length is 100.</msg>
+<msg time="2026-12-21T14:18:52.738187" level="INFO">${quantidade} = 100</msg>
+<var>${quantidade}</var>
+<arg>${resposta.json()}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.737201" elapsed="0.001019"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${quantidade} &gt; 0</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.738376" elapsed="0.000407"/>
+</kw>
+<kw name="Get From List" owner="Collections">
+<msg time="2026-12-21T14:18:52.739420" level="INFO">${primeiro} = {'userId': 1, 'id': 1, 'title': 'sunt aut facere repellat provident occaecati excepturi optio reprehenderit', 'body': 'quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit...</msg>
+<var>${primeiro}</var>
+<arg>${resposta.json()}</arg>
+<arg>0</arg>
+<doc>Returns the value specified with an `index` from `list`.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.738926" elapsed="0.000548"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${primeiro}</arg>
+<arg>id</arg>
+<doc>Fails if `key` is not found from `dictionary`.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.739615" elapsed="0.000252"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${primeiro}</arg>
+<arg>title</arg>
+<doc>Fails if `key` is not found from `dictionary`.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.740005" elapsed="0.000176"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${primeiro}</arg>
+<arg>body</arg>
+<doc>Fails if `key` is not found from `dictionary`.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.740431" elapsed="0.000207"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${primeiro}</arg>
+<arg>userId</arg>
+<doc>Fails if `key` is not found from `dictionary`.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.740868" elapsed="0.000178"/>
+</kw>
+<kw name="Delete All Sessions" owner="RequestsLibrary" type="TEARDOWN">
+<msg time="2026-12-21T14:18:52.741377" level="INFO">Deleting All Sessions</msg>
+<doc>Removes all the session objects </doc>
+<status status="PASS" start="2026-12-21T14:18:52.741287" elapsed="0.000193"/>
+</kw>
+<doc>GET /posts deve retornar 200 e uma lista com pelo menos um item.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.644990" elapsed="0.096549"/>
+</test>
+<test id="s1-t2" name="Consultar post por id" line="32">
+<kw name="Abrir sessao da API">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:52.742992" level="INFO">Creating Session using : alias=api, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>api</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=${True}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-12-21T14:18:52.742769" elapsed="0.000417"/>
+</kw>
+<doc>Cria uma sessão nomeada "api" apontando para https://jsonplaceholder.typicode.com.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.742413" elapsed="0.000868"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:52.782004" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts/1 
+ path_url=/posts/1 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-12-21T14:18:52.782128" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts/1 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 21 Dec 2026 17:18:52 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'etag': 'W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599544', 'x-ratelimit-reset': '1791949795', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=0XbdVHC6Wvx5RbSLhVyiNvOdgbXrxifKESCAC8tzjRPU6vTBSWy5T2xmjCkMgGZDxyu9bHOQHhA0jA%2BmzsVbDwXatrl1i07STadxyGBe%2B1U1f3KNHJailjeP6ESq8LYaJ6xuP%2FIr7nwurhdHGZz5e6UMzQZ4PF63POjs"}]}', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Age': '3476', 'cf-cache-status': 'HIT', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': 'a6d88c6be8441b26-GRU', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+} 
+ </msg>
+<msg time="2026-12-21T14:18:52.782289" level="INFO">${resposta} = &lt;Response [200]&gt;</msg>
+<var>${resposta}</var>
+<arg>api</arg>
+<arg>/posts/${ID_EXISTENTE}</arg>
+<arg>expected_status=200</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.743414" elapsed="0.038910"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-12-21T14:18:52.783047" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${resposta.json()}[id]</arg>
+<arg>${ID_EXISTENTE}</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.782529" elapsed="0.000598"/>
+</kw>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-12-21T14:18:52.783780" level="INFO">Length is 74.</msg>
+<arg>${resposta.json()}[title]</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.783249" elapsed="0.000586"/>
+</kw>
+<kw name="Delete All Sessions" owner="RequestsLibrary" type="TEARDOWN">
+<msg time="2026-12-21T14:18:52.784121" level="INFO">Deleting All Sessions</msg>
+<doc>Removes all the session objects </doc>
+<status status="PASS" start="2026-12-21T14:18:52.784035" elapsed="0.000166"/>
+</kw>
+<doc>GET /posts/1 deve retornar o post com o id solicitado.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.741841" elapsed="0.042413"/>
+</test>
+<test id="s1-t3" name="Criar um novo post" line="40">
+<kw name="Abrir sessao da API">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:52.785555" level="INFO">Creating Session using : alias=api, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>api</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=${True}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-12-21T14:18:52.785368" elapsed="0.000335"/>
+</kw>
+<doc>Cria uma sessão nomeada "api" apontando para https://jsonplaceholder.typicode.com.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.785068" elapsed="0.000717"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-12-21T14:18:52.786482" level="INFO">${corpo} = {'title': 'Teste Robot Framework', 'body': 'Comentarios explicam cada passo deste teste.', 'userId': 1}</msg>
+<var>${corpo}</var>
+<arg>title=Teste Robot Framework</arg>
+<arg>body=Comentarios explicam cada passo deste teste.</arg>
+<arg>userId=${1}</arg>
+<doc>Creates and returns a dictionary based on the given `items`.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.785948" elapsed="0.000568"/>
+</kw>
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:52.972251" level="INFO">POST Request : url=https://jsonplaceholder.typicode.com/posts 
+ path_url=/posts 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '103', 'Content-Type': 'application/json'} 
+ body=b'{"title": "Teste Robot Framework", "body": "Comentarios explicam cada passo deste teste.", "userId": 1}' 
+ </msg>
+<msg time="2026-12-21T14:18:52.972493" level="INFO">POST Response : url=https://jsonplaceholder.typicode.com/posts 
+ status=201, reason=Created 
+ headers={'Date': 'Mon, 21 Dec 2026 17:18:52 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '124', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'access-control-expose-headers': 'Location', 'Cache-Control': 'no-cache', 'etag': 'W/"7c-dUffFShMnt/wlHQC+74V/a3Uo3k"', 'expires': '-1', 'location': 'https://jsonplaceholder.typicode.com/posts/101', 'pragma': 'no-cache', 'vary': 'Origin, X-HTTP-Method-Override, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599999', 'x-ratelimit-reset': '1797874748', 'cf-cache-status': 'DYNAMIC', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=0v48Q%2BtX5NCNdyXorrAk2JekvOLiH7hXDcBJRKY0ic%2B5QS7ySUqe50Pe6%2Fho5fItlPUzRZy%2FG5A4yWRhf0Dm9OPn2TBkLy7EUXBbu3N9h22cvXnYB8vXZHJJHyMBA%2BW4kh0Wlw2Y6tpSxTgU00%2FUsXb4C3%2FKSL4YQZ9G"}]}', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Server': 'cloudflare', 'CF-RAY': 'a6d88c6c39955b62-GRU', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={
+  "title": "Teste Robot Framework",
+  "body": "Comentarios explicam cada passo deste teste.",
+  "userId": 1,
+  "id": 101
+} 
+ </msg>
+<msg time="2026-12-21T14:18:52.972803" level="INFO">${resposta} = &lt;Response [201]&gt;</msg>
+<var>${resposta}</var>
+<arg>api</arg>
+<arg>/posts</arg>
+<arg>json=${corpo}</arg>
+<arg>expected_status=201</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.786813" elapsed="0.186064"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${resposta.json()}[title]</arg>
+<arg>Teste Robot Framework</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.973258" elapsed="0.001072"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${resposta.json()}</arg>
+<arg>id</arg>
+<doc>Fails if `key` is not found from `dictionary`.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.974769" elapsed="0.000820"/>
+</kw>
+<kw name="Delete All Sessions" owner="RequestsLibrary" type="TEARDOWN">
+<msg time="2026-12-21T14:18:52.976406" level="INFO">Deleting All Sessions</msg>
+<doc>Removes all the session objects </doc>
+<status status="PASS" start="2026-12-21T14:18:52.976193" elapsed="0.000412"/>
+</kw>
+<doc>POST /posts deve aceitar o corpo JSON e devolver 201 com o id gerado.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.784512" elapsed="0.192180"/>
+</test>
+<test id="s1-t4" name="Atualizar um post existente" line="58">
+<kw name="Abrir sessao da API">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:52.981458" level="INFO">Creating Session using : alias=api, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>api</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=${True}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-12-21T14:18:52.980994" elapsed="0.000814"/>
+</kw>
+<doc>Cria uma sessão nomeada "api" apontando para https://jsonplaceholder.typicode.com.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.978429" elapsed="0.003577"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-12-21T14:18:52.983574" level="INFO">${corpo} = {'id': '1', 'title': 'Titulo atualizado', 'body': 'Corpo atualizado pelo teste', 'userId': 1}</msg>
+<var>${corpo}</var>
+<arg>id=${ID_EXISTENTE}</arg>
+<arg>title=Titulo atualizado</arg>
+<arg>body=Corpo atualizado pelo teste</arg>
+<arg>userId=${1}</arg>
+<doc>Creates and returns a dictionary based on the given `items`.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.982391" elapsed="0.001260"/>
+</kw>
+<kw name="PUT On Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:53.448153" level="INFO">PUT Request : url=https://jsonplaceholder.typicode.com/posts/1 
+ path_url=/posts/1 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '93', 'Content-Type': 'application/json'} 
+ body=b'{"id": "1", "title": "Titulo atualizado", "body": "Corpo atualizado pelo teste", "userId": 1}' 
+ </msg>
+<msg time="2026-12-21T14:18:53.448383" level="INFO">PUT Response : url=https://jsonplaceholder.typicode.com/posts/1 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 21 Dec 2026 17:18:53 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'no-cache', 'etag': 'W/"65-kOYlgTpM7QpYVhJ26LrR886toHU"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599998', 'x-ratelimit-reset': '1797874748', 'cf-cache-status': 'DYNAMIC', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=AQ1at%2BeZn4W7OcDke3okm6r%2FOFQdY4LyiT5TeWkSeNkZITRdt2iPtlJNokHKfvFpCaltK6tkCutHp4qhehlvpriiVvO37aLdQg4bvRDROMLryMuT5s6HZqYW6ZQQFGsw1%2F2DAdu0WokXcePjgS025wC4T2OZ6OJA5kNk"}]}', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': 'a6d88c6d9a1f593b-GRU', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={
+  "id": 1,
+  "title": "Titulo atualizado",
+  "body": "Corpo atualizado pelo teste",
+  "userId": 1
+} 
+ </msg>
+<msg time="2026-12-21T14:18:53.449133" level="INFO">${resposta} = &lt;Response [200]&gt;</msg>
+<var>${resposta}</var>
+<arg>api</arg>
+<arg>/posts/${ID_EXISTENTE}</arg>
+<arg>json=${corpo}</arg>
+<arg>expected_status=200</arg>
+<doc>Sends a PUT request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.983989" elapsed="0.465229"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${resposta.json()}[title]</arg>
+<arg>Titulo atualizado</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-12-21T14:18:53.449595" elapsed="0.001066"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-12-21T14:18:53.451866" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${resposta.json()}[id]</arg>
+<arg>${ID_EXISTENTE}</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-12-21T14:18:53.451008" elapsed="0.001004"/>
+</kw>
+<kw name="Delete All Sessions" owner="RequestsLibrary" type="TEARDOWN">
+<msg time="2026-12-21T14:18:53.452603" level="INFO">Deleting All Sessions</msg>
+<doc>Removes all the session objects </doc>
+<status status="PASS" start="2026-12-21T14:18:53.452426" elapsed="0.000332"/>
+</kw>
+<doc>PUT /posts/1 deve devolver 200 e o título enviado.</doc>
+<status status="PASS" start="2026-12-21T14:18:52.977166" elapsed="0.475696"/>
+</test>
+<test id="s1-t5" name="Excluir um post" line="75">
+<kw name="Abrir sessao da API">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:53.455967" level="INFO">Creating Session using : alias=api, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>api</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=${True}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-12-21T14:18:53.455524" elapsed="0.000787"/>
+</kw>
+<doc>Cria uma sessão nomeada "api" apontando para https://jsonplaceholder.typicode.com.</doc>
+<status status="PASS" start="2026-12-21T14:18:53.454832" elapsed="0.001664"/>
+</kw>
+<kw name="DELETE On Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:53.634810" level="INFO">DELETE Request : url=https://jsonplaceholder.typicode.com/posts/1 
+ path_url=/posts/1 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '0'} 
+ body=None 
+ </msg>
+<msg time="2026-12-21T14:18:53.634968" level="INFO">DELETE Response : url=https://jsonplaceholder.typicode.com/posts/1 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 21 Dec 2026 17:18:53 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '2', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'no-cache', 'etag': 'W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599997', 'x-ratelimit-reset': '1797874748', 'cf-cache-status': 'DYNAMIC', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=N95T1L8atOSUg2n8iR3TMlC66r9V7KvqZmtoa03UCh1vMoewTxRUhXgiWskCsnktMvXJR7NYZHrSK6BkVDerI1rM1zcDKx9cYsZw%2BAMQIgOmU0szoZmVfn3muUUQy%2BPG3ySGjqqvCWRTbnB9s1TCrkNPIXJMpDE0J6qa"}]}', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Server': 'cloudflare', 'CF-RAY': 'a6d88c706fc6cd6d-GRU', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={} 
+ </msg>
+<arg>api</arg>
+<arg>/posts/${ID_EXISTENTE}</arg>
+<arg>expected_status=200</arg>
+<doc>Sends a DELETE request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-12-21T14:18:53.456757" elapsed="0.178314"/>
+</kw>
+<kw name="Delete All Sessions" owner="RequestsLibrary" type="TEARDOWN">
+<msg time="2026-12-21T14:18:53.635474" level="INFO">Deleting All Sessions</msg>
+<doc>Removes all the session objects </doc>
+<status status="PASS" start="2026-12-21T14:18:53.635365" elapsed="0.000188"/>
+</kw>
+<doc>DELETE /posts/1 deve responder 200.</doc>
+<status status="PASS" start="2026-12-21T14:18:53.453490" elapsed="0.182113"/>
+</test>
+<test id="s1-t6" name="Consultar post que nao existe" line="81">
+<kw name="Abrir sessao da API">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:53.636902" level="INFO">Creating Session using : alias=api, url=https://jsonplaceholder.typicode.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>api</arg>
+<arg>${BASE_URL}</arg>
+<arg>verify=${True}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-12-21T14:18:53.636665" elapsed="0.000401"/>
+</kw>
+<doc>Cria uma sessão nomeada "api" apontando para https://jsonplaceholder.typicode.com.</doc>
+<status status="PASS" start="2026-12-21T14:18:53.636359" elapsed="0.000792"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-12-21T14:18:53.815437" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/posts/99999 
+ path_url=/posts/99999 
+ headers={'User-Agent': 'python-requests/2.32.4', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-12-21T14:18:53.815672" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/posts/99999 
+ status=404, reason=Not Found 
+ headers={'Date': 'Mon, 21 Dec 2026 17:18:53 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '2', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'etag': 'W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"', 'expires': '-1', 'pragma': 'no-cache', 'vary': 'Origin, Accept-Encoding', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '3600000', 'x-ratelimit-remaining': '3599997', 'x-ratelimit-reset': '1797871148', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'cf-cache-status': 'HIT', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IKIdIqoHvme8S%2BTnqlswBu5ey0hDd8qhfPTHgWr88VqrkZ9mmV%2BGmF1CMrC6QVbfgmFOg7UFxyXxXOs3JKqupd9kURXc4PQ1z51WTxv6RHSD939u77nCToEj4CED8%2F1zcHTgJ0gsCfwxUOV5vPpoNV9cFBsplgUCWDtg"}]}', 'Server': 'cloudflare', 'CF-RAY': 'a6d88c717879dc0c-GRU', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={} 
+ </msg>
+<arg>api</arg>
+<arg>/posts/${ID_INEXISTENTE}</arg>
+<arg>expected_status=404</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-12-21T14:18:53.637277" elapsed="0.179191"/>
+</kw>
+<kw name="Delete All Sessions" owner="RequestsLibrary" type="TEARDOWN">
+<msg time="2026-12-21T14:18:53.817275" level="INFO">Deleting All Sessions</msg>
+<doc>Removes all the session objects </doc>
+<status status="PASS" start="2026-12-21T14:18:53.817056" elapsed="0.000412"/>
+</kw>
+<doc>GET de um id inexistente deve responder 404.</doc>
+<status status="PASS" start="2026-12-21T14:18:53.635851" elapsed="0.181740"/>
+</test>
+<status status="PASS" start="2026-12-21T14:18:51.101802" elapsed="2.716752"/>
+</suite>
+<statistics>
+<total>
+<stat pass="6" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Teste Api" id="s1" pass="6" fail="0" skip="0">Teste Api</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
